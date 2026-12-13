@@ -1,6 +1,7 @@
 
 import React, { useState } from 'react';
 import { useApp } from '../store';
+import { PWAInstallButton } from './PWAInstallButton';
 
 export const Login: React.FC = () => {
   const { login, brandConfig, clearSession, cloudError, isCloudConnected, saveCloudConfig, cloudConfig } = useApp();
@@ -152,7 +153,8 @@ export const Login: React.FC = () => {
           </div>
         </div>
 
-        <div className="mt-8 flex flex-col items-center gap-2">
+        <div className="mt-8 flex flex-col items-center gap-3">
+          <PWAInstallButton variant="dark" />
           <p className="text-[10px] font-bold text-slate-500 uppercase tracking-widest">
             Enterprise Food OS
           </p>

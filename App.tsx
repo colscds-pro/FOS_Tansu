@@ -22,6 +22,7 @@ import { LoyaltyManagement } from './components/LoyaltyManagement';
 import { Attendance } from './components/Attendance';
 import { MenuEngineering } from './components/MenuEngineering';
 import { Maintenance } from './components/Maintenance';
+import { OfflineIndicator } from './components/PWAInstallButton';
 
 const MainApp: React.FC = () => {
   const { isAuthenticated, isInitialLoading, brandConfig } = useApp();
@@ -80,6 +81,7 @@ const App: React.FC = () => {
   return (
     <AppProvider>
       <MainApp />
+      <OfflineIndicator />
     </AppProvider>
   );
 };

@@ -2,6 +2,7 @@
 import React, { useState } from 'react';
 import { useApp } from '../store';
 import { UserRole } from '../types';
+import { PWAInstallButton } from './PWAInstallButton';
 
 interface SidebarProps { activeTab: string; setActiveTab: (tab: string) => void; closeDrawer?: () => void; }
 
@@ -141,7 +142,8 @@ export const Layout: React.FC<{ children: React.ReactNode; activeTab: string; se
                </div>
              </div>
           </div>
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-3">
+            <PWAInstallButton />
             <div className="bg-slate-50 border-2 border-slate-100 p-1.5 md:p-2 rounded-2xl flex items-center gap-2">
               <select className="text-[11px] md:text-[13px] font-black bg-transparent focus:outline-none cursor-pointer max-w-[120px] md:max-w-none" style={{ color: brandConfig.primaryColor }} value={selectedOutletId} onChange={(e) => switchOutlet(e.target.value)}>
                 {isGlobalManager && <option value="all">🌍 ALL BRANCHES</option>}
